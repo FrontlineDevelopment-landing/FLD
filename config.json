@@ -1,0 +1,261 @@
+{
+  "serverName": "Traverse, Michigan",
+  "guildId": "",
+  "roleIds": {
+    "staff": "1582033951277715487",
+    "trialMod": "1582033951277715488",
+    "mod": "1582033951277715489",
+    "admin": "1582033951294365777",
+    "manager": "1582033951294365778",
+    "founder": "1582033951294365779"
+  },
+  "brandColor": 3447003,
+  "timeZone": "America/New_York",
+  "maxOpenPerUser": 2,
+  "closeDelaySeconds": 5,
+  "panel": {
+    "title": "🎫 {server} Support",
+    "description": "Need a hand? Pick a ticket type from the menu below and fill in the short form. A private channel opens for you and our team will be with you as soon as possible.\n\n**Before you open one**\n• One ticket per issue, please\n• Don't ping staff, they get notified automatically\n• Bugs, ideas, player reports and quick questions go in our other channels, not in a ticket",
+    "placeholder": "Select a ticket type",
+    "image": ""
+  },
+  "types": [
+    {
+      "id": "general",
+      "label": "General Support",
+      "emoji": "💬",
+      "description": "Problems with the game, a purchase or your account",
+      "questions": [
+        {
+          "id": "roblox",
+          "label": "Roblox username",
+          "style": "short",
+          "required": true,
+          "max": 40
+        },
+        {
+          "id": "help",
+          "label": "What's the problem?",
+          "style": "paragraph",
+          "required": true,
+          "max": 1000
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "label": "Staff Report",
+      "emoji": "🛡️",
+      "description": "Report a staff member (handled by Admin+)",
+      "minRank": "admin",
+      "questions": [
+        {
+          "id": "roblox",
+          "label": "Your Roblox username",
+          "style": "short",
+          "required": true,
+          "max": 40
+        },
+        {
+          "id": "who",
+          "label": "Which staff member?",
+          "style": "short",
+          "required": true,
+          "max": 100
+        },
+        {
+          "id": "what",
+          "label": "What happened?",
+          "style": "paragraph",
+          "required": true,
+          "max": 1000
+        },
+        {
+          "id": "evidence",
+          "label": "Evidence link (video / screenshots)",
+          "style": "short",
+          "required": false,
+          "max": 300
+        }
+      ]
+    },
+    {
+      "id": "appeal",
+      "label": "Ban Appeal",
+      "emoji": "⚖️",
+      "description": "Appeal a ban from the game (handled by Admin+)",
+      "minRank": "admin",
+      "questions": [
+        {
+          "id": "roblox",
+          "label": "Your Roblox username",
+          "style": "short",
+          "required": true,
+          "max": 40
+        },
+        {
+          "id": "why",
+          "label": "What were you banned for?",
+          "style": "short",
+          "required": true,
+          "max": 200
+        },
+        {
+          "id": "unban",
+          "label": "Why should we unban you?",
+          "style": "paragraph",
+          "required": true,
+          "max": 1000
+        },
+        {
+          "id": "evidence",
+          "label": "Evidence link (video / screenshots)",
+          "style": "short",
+          "required": false,
+          "max": 300
+        }
+      ]
+    }
+  ],
+  "welcome": {
+    "enabled": true,
+    "text": "Read {rules}, then verify your Roblox account in {verify} to see the rest of the server."
+  },
+  "verify": {
+    "title": "Verify your Roblox account",
+    "text": "Read {rules} first, then press the button. I'll check your Roblox account, set your Roblox username as your name here and open the rest of the server.\n-# Accounts are linked with Bloxlink. By verifying you agree to follow the rules.",
+    "button": "Verify",
+    "role": "Verified",
+    "banner": "verify-banner.png",
+    "roblox": true,
+    "nickname": "{username}"
+  },
+  "giveRoles": {
+    "title": "Get your roles",
+    "text": "Pick what you want to get pinged for. Press a button to get the role, and press it again to remove it.",
+    "banner": "roles-banner.png",
+    "roles": [
+      {
+        "id": "news",
+        "name": "News Ping",
+        "emoji": "📰",
+        "text": "Big announcements and important changes"
+      },
+      {
+        "id": "sneakpeeks",
+        "name": "Sneak Peeks Ping",
+        "emoji": "👀",
+        "text": "First looks at new cars, places and features"
+      },
+      {
+        "id": "updates",
+        "name": "Updates Ping",
+        "emoji": "📦",
+        "text": "New game updates and what changed"
+      },
+      {
+        "id": "media",
+        "name": "Official Media Ping",
+        "emoji": "🎬",
+        "text": "New trailers, videos and screenshots"
+      },
+      {
+        "id": "playtests",
+        "name": "Playtests Ping",
+        "emoji": "🧪",
+        "text": "When you can try the game early"
+      },
+      {
+        "id": "events",
+        "name": "Events Ping",
+        "emoji": "📅",
+        "text": "Game and Discord events"
+      },
+      {
+        "id": "giveaways",
+        "name": "Giveaways Ping",
+        "emoji": "🎉",
+        "text": "New giveaways you can enter"
+      },
+      {
+        "id": "polls",
+        "name": "Polls Ping",
+        "emoji": "📊",
+        "text": "Vote on what gets added next"
+      }
+    ]
+  },
+  "moderation": {
+    "appealLink": "",
+    "permissions": {
+      "warn": "trialMod",
+      "mute": "trialMod",
+      "unmute": "trialMod",
+      "history": "trialMod",
+      "note": "trialMod",
+      "reason": "trialMod",
+      "kick": "mod",
+      "slowmode": "mod",
+      "purge": "admin",
+      "ban": "admin",
+      "unban": "admin",
+      "lock": "admin",
+      "unlock": "admin",
+      "clearwarns": "admin",
+      "announce": "admin",
+      "lockdown": "admin",
+      "massban": "owner",
+      "blacklist": "mod",
+      "giveaway": "admin"
+    },
+    "muteLimits": {
+      "trialMod": "1h",
+      "mod": "1d"
+    },
+    "autoPunish": {
+      "3": "mute:1h",
+      "5": "mute:1d",
+      "7": "kick"
+    },
+    "antiRaid": {
+      "enabled": true,
+      "joinBurst": 8,
+      "joinWindowSeconds": 20,
+      "autoLockdown": true,
+      "minAccountAgeDays": 3,
+      "newAccountAction": "timeout",
+      "newAccountTimeoutHours": 12,
+      "raidKickNewAccounts": true
+    },
+    "automod": {
+      "enabled": true,
+      "blockInvites": true,
+      "maxMentions": 20,
+      "mentionSpamTotal": 15,
+      "mentionSpamWindowSeconds": 60,
+      "spamMessages": 6,
+      "spamWindowSeconds": 5,
+      "spamMuteMinutes": 10,
+      "bannedWords": [],
+      "exemptRoleIds": [],
+      "exemptChannelIds": [],
+      "inviteRoleIds": [],
+      "inviteChannelIds": []
+    },
+    "prefix": "?",
+    "ownerUserIds": [],
+    "antiNuke": {
+      "enabled": true,
+      "windowSeconds": 60,
+      "limits": {
+        "ban": 5,
+        "kick": 5,
+        "channelDelete": 3,
+        "roleDelete": 3
+      },
+      "undoBans": true,
+      "trustedUserIds": []
+    }
+  },
+  "groups": []
+}
