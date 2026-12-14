@@ -219,7 +219,7 @@
     },
     "antiRaid": {
       "enabled": true,
-      "joinBurst": 8,
+      "joinBurst": 1000,
       "joinWindowSeconds": 20,
       "autoLockdown": true,
       "minAccountAgeDays": 3,
